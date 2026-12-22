@@ -15,6 +15,9 @@ export interface Npc {
     photoFilename: null | string;
     uniqueEntryId: string;
     translations:  Translations;
+    hobby?:        string;
+    umbrella?:     null;
+    umbrellaHhp?:  string;
 }
 
 export enum Gender {

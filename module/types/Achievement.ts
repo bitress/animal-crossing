@@ -2,7 +2,7 @@ export interface Achievement {
     sourceSheet:            SourceSheet;
     name:                   string;
     achievementDescription: string;
-    achievementCriteria:    string;
+    achievementCriteria:    null | string;
     num:                    number;
     internalId:             number | string;
     internalName:           string;
@@ -31,4 +31,5 @@ export enum VersionAdded {
     The120 = "1.2.0",
     The130 = "1.3.0",
     The200 = "2.0.0",
+    The300 = "3.0.0",
 }
