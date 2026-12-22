@@ -1,4 +1,127 @@
 
+### 8.3.1 (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* retrieve translations from the new and active spreadsheet
+* remove the seasons spreadsheet in favor of the 'Seasons and Events' tab from the AC spreadsheet
+* **items:** moved repetitive values from variations to the base object
+* **villagers:** changed the key 'defaultClothingID' to 'defaultClothingInternalId'
+
+### Features
+
+* **achievements:** changed the key 'modifier' to 'modifier' ([230e9b8](https://github.com/bitress/animal-crossing/commit/230e9b83c06e977f311646976a803d9f1f019d6d))
+* add 3.0.0 villagers (Cece, Mineru, Tulin, Viché) ([a39c6cb](https://github.com/bitress/animal-crossing/commit/a39c6cb241f295a52843f9b139c1e9757b3d2170))
+* **categories:** add the tab 'Message Cards' to items ([c333c8b](https://github.com/bitress/animal-crossing/commit/c333c8b5b4c4e428ba2d8466e24a59b5673f93ef))
+* **categories:** added support for the tab 'Nook Shopping Seasonal' ([b4b71bd](https://github.com/bitress/animal-crossing/commit/b4b71bd35278d4acb6f7b9a2b1e263dcf3b26a44))
+* **categories:** rename the tools/goods tab as it contains an invalid character ([f13ec16](https://github.com/bitress/animal-crossing/commit/f13ec1635baec13eb9d8eb99183049d0d64945e0))
+* **creatures:** added an array to represent the consecutive hours that a creature is available ([cd285e1](https://github.com/bitress/animal-crossing/commit/cd285e110e6cad460facbf502cb524ed434fedc0))
+* **creatures:** added an array to represent the consecutive months that a creature is available for each hemisphere ([15fce75](https://github.com/bitress/animal-crossing/commit/15fce75cc2f67ff36096a99b9b11cf8f0a051554))
+* generate types for 'seasons and events' ([0c9217f](https://github.com/bitress/animal-crossing/commit/0c9217fd572d16a1c595e0eb453cfeb197339a8c))
+* generate types for 'seasons and events' ([85f41c7](https://github.com/bitress/animal-crossing/commit/85f41c7cdeca4b3aaff18e78c84fc1800c2b8f5c))
+* implement a new exported property for the 'Seasons and Events' tab ([87cd726](https://github.com/bitress/animal-crossing/commit/87cd726c4dd747bf959611cdbc3c1fd720bf3947))
+* improve mapping translations to items ([c956d6e](https://github.com/bitress/animal-crossing/commit/c956d6e679ec1e3288a6d284d42d237ed1932f11))
+* improved mapping of translations ([66b3365](https://github.com/bitress/animal-crossing/commit/66b3365f8cd4bacded333ad66ce5b35665a0d0f0))
+* **items/recipes:** renamed the key 'sources' to 'source' ([8f72126](https://github.com/bitress/animal-crossing/commit/8f72126f673f140ba300e42737bf928cf5568948))
+* **items:** added translations for the series/themes of items ([e8ffab6](https://github.com/bitress/animal-crossing/commit/e8ffab605346c5f183c847d959b9947dccea0e3d))
+* **items:** changed the value 'Not in catalog' to null ([ed89fc0](https://github.com/bitress/animal-crossing/commit/ed89fc0ac8db74a1b54b3b994014cdb42b0c60a5))
+* **items:** check for patterns as well when looking for variations ([557e162](https://github.com/bitress/animal-crossing/commit/557e1627d120efc2127b13f580dec9a8953e62fb))
+* **items:** make sure that items other than furnitures have translations for their pattern/variation ([7c60a9b](https://github.com/bitress/animal-crossing/commit/7c60a9b7eed59ea901afa2ab44d2a5495d6dae05))
+* **items:** moved repetitive values from variations to the base object ([6076924](https://github.com/bitress/animal-crossing/commit/60769244f1f2d9c085ef35db61120977ddcd782d))
+* **items:** moved static entries to the base of items ([8607145](https://github.com/bitress/animal-crossing/commit/8607145038dc97d755114a4b05d910ad9b3b4f7f))
+* **items:** remove translations from recipes ([fc9ec47](https://github.com/bitress/animal-crossing/commit/fc9ec47c3aefdbfa43eb7b038e9ab6e99cd5a803))
+* **items:** set the 'unlock' key to the base object for items with variations ([2b2ea8a](https://github.com/bitress/animal-crossing/commit/2b2ea8a7b15f269a9991595c5d9ecbcedf850b86))
+* merged recipes into their relevant item ([bf19c71](https://github.com/bitress/animal-crossing/commit/bf19c71deb712d80a9af728f840c6804bf88452d))
+* minify json files for the package ([ba59032](https://github.com/bitress/animal-crossing/commit/ba59032ee44e266d122a74a5358dd3c1c61194aa))
+* **npcs:** added support for the new spreadsheet: special npcs ([6daa2c2](https://github.com/bitress/animal-crossing/commit/6daa2c2a8d443556525f7722d29cbbda2d0bf3db))
+* **recipe:** ensure translations for materials are picked from the correct source sheets ([1637110](https://github.com/bitress/animal-crossing/commit/163711046c2e8486b10e3487fb292de783b361a6))
+* **recipes:** added translations for materials ([fb6f5cc](https://github.com/bitress/animal-crossing/commit/fb6f5cc8cd2cd1e6c4a99e2e216138287521ad9a))
+* retrieve translations from the new and active spreadsheet ([78347ec](https://github.com/bitress/animal-crossing/commit/78347ec9ac2781789bb638a1c5c67ce5ad993522))
+* separate values from the key 'unlockNotes' ([71de3ee](https://github.com/bitress/animal-crossing/commit/71de3ee5e178474b0f74a37c666a8be9fe41a0f1))
+* separated specific values of items into an array ([c772f9c](https://github.com/bitress/animal-crossing/commit/c772f9c7286952661618ec4865819312b788a58b))
+* **style:** split the description/catchphrases of items into an array ([e1f4c0b](https://github.com/bitress/animal-crossing/commit/e1f4c0bfb8a98f9c78aa4295e8b07e259df1bf95))
+* support two styles for items ([2b36ce3](https://github.com/bitress/animal-crossing/commit/2b36ce3124fed7e327f75a3f351e538388166659))
+* **translations:** support translations for variations of items other than furnitures ([aa0fbdc](https://github.com/bitress/animal-crossing/commit/aa0fbdc3aa7911a439ee14588c977031fadad50f))
+* updated categories for the summer update of ac ([04d2486](https://github.com/bitress/animal-crossing/commit/04d248629ce5b5bb14b33a363fe14aae33f8e809))
+* **util/separate:** update typings for parameters ([449541a](https://github.com/bitress/animal-crossing/commit/449541acf817fd64993990157b6127fd2d5a3fba))
+* **villagers:** changed the array furnitureList to numbers ([4901431](https://github.com/bitress/animal-crossing/commit/4901431d8515fb04a850c1c47711c7dc394a75d4))
+* **villagers:** changed the key 'defaultClothingID' to 'defaultClothingInternalId' ([4761462](https://github.com/bitress/animal-crossing/commit/4761462bd9e3ed37be1ec47836fdda50950315c6))
+
+
+### Bug Fixes
+
+* **creatures:** fix the misspelling of 'hemisphere' ([70cd6b8](https://github.com/bitress/animal-crossing/commit/70cd6b80e89beed27542486fc62d61d1fbeb1791))
+* **documentation:** fix invalid characters within generated types ([bea9ebf](https://github.com/bitress/animal-crossing/commit/bea9ebf145bcb7fbb867ae9888ce726d0f8f519e))
+* ensure that the names of translations are in english before checking ([9dccb9b](https://github.com/bitress/animal-crossing/commit/9dccb9beec6bd875314af5df78d868d89095b3fd))
+* fixed keys to separate from achievements ([3c612f6](https://github.com/bitress/animal-crossing/commit/3c612f6739c22ad7843b3974cab7880019da7ce3))
+* ignore message cards when setting recipes for items ([2c57b7e](https://github.com/bitress/animal-crossing/commit/2c57b7e93e0c8437ba25887fe3bddea172e90fe0))
+* **items:** correctly set translations for patterns ([066c5b3](https://github.com/bitress/animal-crossing/commit/066c5b3aa744c16b7a06602cbff96abe68f69c4e))
+* **items:** correctly set translations for patterns ([eede6fe](https://github.com/bitress/animal-crossing/commit/eede6fe313d717552ed8261ceb832855ae5df610))
+* **items:** ensure that a valid translation has been found ([c386989](https://github.com/bitress/animal-crossing/commit/c3869897d341f75fa77a0d16b2e0edcaa3a2f833))
+* **spreadsheets:** use the new translation spreadsheet ([70f1447](https://github.com/bitress/animal-crossing/commit/70f144780ad25bf03faaa36c9545f72d3e175c4d))
+* **translations:** ensure translations are picked from desired source sheets ([0dfe46d](https://github.com/bitress/animal-crossing/commit/0dfe46d5c9d399c59a81a4728dd9ef9c4692cef2))
+* **translations:** separate the checks when looking for variations so both checks are ensured ([702d5e1](https://github.com/bitress/animal-crossing/commit/702d5e1e76975b6a2f0d5f0a1965bee6d91479c5))
+* **translations:** set the correct name for translations of catchphrases ([5340347](https://github.com/bitress/animal-crossing/commit/53403472f10686e9244e54c54dc3ea9f847ef523))
+* update property for the spreadsheet module ([ac4c5a8](https://github.com/bitress/animal-crossing/commit/ac4c5a8e26306b0310693121b6f980e4c44048c9))
+* **util/separate:** return an empty array if null is given ([7940eb4](https://github.com/bitress/animal-crossing/commit/7940eb4ae91566f36046853b39a054062a714ead))
+
+
+### Formatting
+
+* **json:** add the key 'style' to the list of values to separate ([c914370](https://github.com/bitress/animal-crossing/commit/c91437012a32e31053d5d1114f0d1c19ac96b64c))
+* **json:** add the key 'style' to the list of values to separate ([971bf8d](https://github.com/bitress/animal-crossing/commit/971bf8d576cff36b446b69d99ed64374d9367942))
+* **json:** alphabetized output ([341cd2b](https://github.com/bitress/animal-crossing/commit/341cd2b9a1bfa55e3d8032d6497270d07393a355))
+* **json:** moved the generated json files into a sub-directory ([a0c7484](https://github.com/bitress/animal-crossing/commit/a0c7484a853c7e97fb6036389fa3029241419337))
+* **json:** moved the generated json files into a sub-directory ([c95562f](https://github.com/bitress/animal-crossing/commit/c95562f7577374fe0bf622914554abe1417a7fd6))
+
+
+### Refactor
+
+* favor exporting constants ([009a7c9](https://github.com/bitress/animal-crossing/commit/009a7c9c8b2ffd27aa832fb70a051dcfae1f82a3))
+* refactor codebase ([5e90912](https://github.com/bitress/animal-crossing/commit/5e90912928fd8cdaa1ddbc0deef4f4ceddbb5923))
+* refactor codebase ([08aa9e6](https://github.com/bitress/animal-crossing/commit/08aa9e6a8c96c44a15245a0625c8c071fee55d9d))
+* refactor codebase ([027d7f7](https://github.com/bitress/animal-crossing/commit/027d7f711d60bb274fe95174ed37242ecf89baa0))
+* **util:** move readdir into it's own file ([409ae08](https://github.com/bitress/animal-crossing/commit/409ae085c531ab897f756ec4178b926278b41d4f))
+
+
+### Build System
+
+* ensure scripts finish successfully before running another script ([54624e7](https://github.com/bitress/animal-crossing/commit/54624e7d4f5d7fde7f3ddbea13ac2fd0d23c4499))
+* fix the header for the 'remove' section ([92189b8](https://github.com/bitress/animal-crossing/commit/92189b86bbc23b72cbcd9d370e5f5a14f43eb912))
+* implement a config file for building changelogs ([a17fa5f](https://github.com/bitress/animal-crossing/commit/a17fa5f7ef05b9239b1901a10c90d4592960c08f))
+* implement a new section for additions/changes ([381b0d1](https://github.com/bitress/animal-crossing/commit/381b0d1965cb06e6fc4492b2e2e11aff1910e2c9))
+* implement a new section for aspects that are removed ([13c59d6](https://github.com/bitress/animal-crossing/commit/13c59d6b843e609f2c3ceb11cb5dbe46ce6f9743))
+
+
+### Removals
+
+* remove 'ids' ([2eb75b4](https://github.com/bitress/animal-crossing/commit/2eb75b402a212c160d602a7c0d4bacfaf630693a))
+* remove the seasons spreadsheet in favor of the 'Seasons and Events' tab from the AC spreadsheet ([7a44ba3](https://github.com/bitress/animal-crossing/commit/7a44ba334ef34710ef6e8bead2332f88fb348c7c))
+
+
+### Additions
+
+* 3.0.0 items, Cornimer and hotel achievements ([c731f97](https://github.com/bitress/animal-crossing/commit/c731f97d66289f03e6253838cc82f360219bad23))
+* implement additions/changes from 1/29 to 2/27 ([7075ff6](https://github.com/bitress/animal-crossing/commit/7075ff6813ba6ce5f759b414ada376247f4946d4))
+* implement additions/changes from 10/1 ([2a3ab44](https://github.com/bitress/animal-crossing/commit/2a3ab4499f50460dbbda3592684b965c9b97decc))
+* implement additions/changes from 10/3 to 10/12 ([ec2a9ec](https://github.com/bitress/animal-crossing/commit/ec2a9ec07c1490d8de408235026797c4ac1544b0))
+* implement additions/changes from 3/21 to 5/24 ([ffb1ac1](https://github.com/bitress/animal-crossing/commit/ffb1ac1735ba596f9a0fb7f09662cae9d61a58fd))
+* implement additions/changes from 5/24 to 8/2 ([8f77172](https://github.com/bitress/animal-crossing/commit/8f7717272b9089cd5f95d6a3c710ab61e2a9bdf0))
+* implement additions/changes from 8/14 to 9/17 ([1f88956](https://github.com/bitress/animal-crossing/commit/1f8895672bc7f40345f9ef916f374948edc0817f))
+* implement additions/changes from the 1.9.0 update ([97fa125](https://github.com/bitress/animal-crossing/commit/97fa1250b73a4274d507c4a77d4d67b01ac36018))
+* implement additions/changes from the december update ([6fbca0f](https://github.com/bitress/animal-crossing/commit/6fbca0fa06823d0fed0384a28a7e7d64b4b4d663))
+* implement additions/changes from the festival update ([f6681dc](https://github.com/bitress/animal-crossing/commit/f6681dcbb8db8bb5eb7dbbdf26db1b4127bda1f9))
+* implement additions/changes from the halloween update ([b73643e](https://github.com/bitress/animal-crossing/commit/b73643e7083a3e1087b65b4c0e0d6b3100e94470))
+* implement additions/changes from the latest update ([d1d2b0f](https://github.com/bitress/animal-crossing/commit/d1d2b0f0f3c36d2e9066a53333751adf3900abd1))
+* implement additions/changes from the latest update ([2ce2604](https://github.com/bitress/animal-crossing/commit/2ce2604b06c973873e185a0a59d1a142f3b65360))
+* implement additions/changes from the new year update ([e5028e4](https://github.com/bitress/animal-crossing/commit/e5028e48341abdc020015e54907d37d2aebc4f32))
+* implement additions/changes from the turkey day update ([45af291](https://github.com/bitress/animal-crossing/commit/45af29162c74924198c86dba41a4724df8fc9163))
+* implement additions/changes up to 1/06 ([cef1b61](https://github.com/bitress/animal-crossing/commit/cef1b613836ef48773de220888db90e9776f7673))
+* implement additions/changes up to 10/2 ([ed9af2c](https://github.com/bitress/animal-crossing/commit/ed9af2c7dac91d003cbf58920dc4d42b579c7f5f))
+* implement changes/fixes ([667fafa](https://github.com/bitress/animal-crossing/commit/667fafa9074bc805ad1d614498a6ba5a787e6c13))
+* implement translations for new items ([ad07f6a](https://github.com/bitress/animal-crossing/commit/ad07f6a8b345ffa40a8d609dbcd53bad157554f8))
+
 ## [8.2.0](https://github.com/Norviah/animal-crossing/compare/v8.1.0...v8.2.0) (2022-01-07)
 
 
