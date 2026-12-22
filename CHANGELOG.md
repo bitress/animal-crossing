@@ -1,4 +1,6 @@
 
+### [8.3.2](https://github.com/bitress/animal-crossing/compare/v8.3.1...v8.3.2) (2026-12-22)
+
 ### 8.3.1 (2026-12-22)
 
 
