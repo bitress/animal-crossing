@@ -5,24 +5,33 @@ export interface Npc {
     photoImage:    null | string;
     gender:        Gender;
     genderAsia:    Gender;
-    versionAdded:  null | string;
-    npcId:         string;
-    internalId:    number;
+    hobby:         Hobby;
     birthday:      string;
-    nameColor:     null | string;
-    bubbleColor:   null | string;
+    umbrella:      null | string;
+    umbrellaHhp:   null | string;
+    nameColor:     string;
+    bubbleColor:   string;
+    versionAdded:  null | string;
     iconFilename:  null | string;
     photoFilename: null | string;
+    npcId:         string;
+    internalId:    number;
     uniqueEntryId: string;
     translations:  Translations;
-    hobby?:        string;
-    umbrella?:     null;
-    umbrellaHhp?:  string;
 }
 
 export enum Gender {
     Female = "Female",
     Male = "Male",
+}
+
+export enum Hobby {
+    Education = "Education",
+    Fashion = "Fashion",
+    Fitness = "Fitness",
+    Music = "Music",
+    Nature = "Nature",
+    Play = "Play",
 }
 
 export enum SourceSheet {

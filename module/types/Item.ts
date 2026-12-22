@@ -9,11 +9,12 @@ export interface Item {
     diy?:                     boolean;
     bodyCustomize?:           boolean;
     patternCustomize?:        boolean;
+    patternCustomizeOptions?: null;
     stackSize?:               number;
     kitCost?:                 number | null;
     kitType?:                 null;
     cyrusCustomizePrice?:     number | null;
-    buy:                      number | null;
+    buy:                      number;
     sell?:                    number | null;
     size?:                    Size;
     surface?:                 boolean;
@@ -79,10 +80,11 @@ export interface Item {
     framedImage?:             null | string;
     albumImage?:              null | string;
     inventoryImage?:          null | string;
+    shopImage?:               null | string;
     inventoryFilename?:       string;
     storageFilename?:         string;
+    shopFilename?:            null | string;
     sizeCategory?:            SizeCategory;
-    patternCustomizeOptions?: null;
     primaryShape?:            PrimaryShape;
     secondaryShape?:          SecondaryShape;
     vfx?:                     boolean;
@@ -104,8 +106,6 @@ export interface Item {
     realArtworkTitle?:        string;
     artist?:                  string;
     soundType?:               SoundType;
-    shopImage?:               null;
-    shopFilename?:            null;
 }
 
 export enum Catalog {
@@ -479,6 +479,7 @@ export enum ItemSourceSheet {
     Music = "Music",
     Other = "Other",
     Photos = "Photos",
+    Plants = "Plants",
     Posters = "Posters",
     Rugs = "Rugs",
     Shoes = "Shoes",
@@ -697,6 +698,7 @@ export interface VariationElement {
     image?:                   string;
     pattern?:                 null | string;
     patternTitle?:            null | string;
+    patternCustomizeOptions?: PatternCustomizeOptions | null;
     kitType?:                 KitType | null;
     cyrusCustomizePrice?:     number;
     surface?:                 boolean;
@@ -706,7 +708,6 @@ export interface VariationElement {
     stackSize?:               number;
     foodPower?:               number | null;
     patternTranslations?:     PatternTranslations;
-    patternCustomizeOptions?: PatternCustomizeOptions | null;
     doorDeco?:                boolean;
     soundType?:               SoundType;
     uses?:                    number | string;

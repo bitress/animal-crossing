@@ -21,6 +21,7 @@ export const categories = {
     'Music',
     'Other',
     'Photos',
+    'Plants',
     'Posters',
     'Rugs',
     'Shoes',

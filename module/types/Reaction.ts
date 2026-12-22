@@ -15,7 +15,7 @@ export interface Reaction {
 }
 
 export enum SeasonEvent {
-    FestivaleReadyDaysFestivale = "Festivale (ready days); Festivale",
+    FestivaleDaysBeforeFestivale = "Festivale (days before); Festivale",
     Halloween = "Halloween",
     HappyHomeParadise = "Happy Home Paradise",
 }

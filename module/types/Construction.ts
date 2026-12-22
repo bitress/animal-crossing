@@ -1,14 +1,14 @@
 export interface Construction {
     sourceSheet:   SourceSheet;
-    name:          null | string;
+    name:          string;
     image:         string;
-    buy:           number | null;
-    category:      Category | null;
-    source:        Source[] | null;
+    buy:           number;
+    category:      Category;
+    source:        Source[];
     filename:      string;
     versionAdded:  VersionAdded;
     uniqueEntryId: string;
-    translations:  Translations | null;
+    translations:  Translations;
 }
 
 export enum Category {
@@ -16,7 +16,7 @@ export enum Category {
     Door = "Door",
     Incline = "Incline",
     Mailbox = "Mailbox",
-    Roofing = "Roofing",
+    Roof = "Roof",
     Siding = "Siding",
 }
 
