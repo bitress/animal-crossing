@@ -1,4 +1,31 @@
 
+## [9.0.0](https://github.com/bitress/animal-crossing/compare/v8.3.2...v9.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* - SeasonsAndEvents: datesNorthernHemisphere / datesSouthernHemisphere are
+  replaced by per-year columns 2000Nh … 2060Sh ("Jun 27", "Jan 20 – Feb 18").
+  Events on several dates are one row each ("Bug-Off (1)" … "(4)", same
+  displayName). eventNotes, year, unlockDate and unlockMethod are removed.
+  Types: "Shopping season" is gone; "Calendar season" and "Blooming season"
+  are new.
+- Items: trees and flower plants have sourceSheet "Plants" (was "Other"),
+  plus buds, stems and nurseries. The 16 "present (colour)" items are one
+  "present" with variations. MsgWherearenOffice00 is "Card from Paradise
+  Planning". seasonEvent labels changed ("Summer shopping" → "Summer
+  (shopping)", "Bug-Off" → "Bug-Off (1); …").
+- Construction: the 182 unnamed entries are named Siding entries; category
+  "Roofing" is "Roof".
+- Images are served from nh-cdn.catalogue.ac instead of acnhcdn.com.
+- Types regenerated with quicktype from the new data.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+### Features
+
+* full data refresh from the August sheets ([e5286d4](https://github.com/bitress/animal-crossing/commit/e5286d407f587481533f82b67956a28f2e117fc3))
+
 ### [8.3.2](https://github.com/bitress/animal-crossing/compare/v8.3.1...v8.3.2) (2026-12-22)
 
 ### 8.3.1 (2026-12-22)
